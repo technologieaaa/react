@@ -1,0 +1,72 @@
+/* Notifications.css */
+.notif-container {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 15px;
+  border-radius: 10px;
+  background-color: #f5f5f5;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.notif-container h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.notif-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.notif-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  background-color: white;
+  transition: background 0.3s;
+}
+
+.notif-item.unread {
+  background-color: #e3f2fd;
+}
+
+.notif-text {
+  flex: 1;
+}
+
+.notif-date {
+  font-size: 12px;
+  color: gray;
+  margin-left: 10px;
+}
+
+.notif-actions button {
+  background: none;
+  border: none;
+  margin-left: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  color: #1976d2;
+}
+
+.btn-clear {
+  margin-top: 10px;
+  padding: 6px 12px;
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.no-notif {
+  text-align: center;
+  margin-top: 30px;
+  color: gray;
+}

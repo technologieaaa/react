@@ -1,0 +1,15 @@
+{
+  "Home": "Accueil",
+  "ParentPortal": "Portail Parent",
+  "Dossier": "Dossier Élève",
+  "Registration": "Inscription",
+  "Calendar": "Calendrier",
+  "Messages": "Messagerie",
+  "Logout": "Déconnexion",
+  "Login": "Connexion",
+  "Register": "Créer un compte",
+  "AdminDashboard": "Espace Admin",
+  "Statistics": "Statistiques",
+  "TeacherDashboard": "Espace Enseignant",
+  "ClassesSchedule": "📚 Classes & Emplois"
+}

@@ -1,0 +1,70 @@
+/* src/component/pages/Parametres.css */
+
+.param-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.param-container h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #1976d2;
+}
+
+.param-card {
+  background-color: #fff;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.param-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.param-item label {
+  font-weight: 600;
+  color: #333;
+}
+
+.param-item select {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.btn-toggle, .btn-edit {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-toggle {
+  background-color: #1976d2;
+  color: #fff;
+}
+
+.btn-toggle:hover {
+  background-color: #115293;
+}
+
+.btn-edit {
+  background-color: #ff9800;
+  color: #fff;
+}
+
+.btn-edit:hover {
+  background-color: #f57c00;
+}

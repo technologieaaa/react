@@ -1,0 +1,15 @@
+{
+  "Home": "Home",
+  "ParentPortal": "Parent Portal",
+  "Dossier": "Student File",
+  "Registration": "Registration",
+  "Calendar": "Calendar",
+  "Messages": "Messages",
+  "Logout": "Logout",
+  "Login": "Login",
+  "Register": "Register",
+  "AdminDashboard": "Admin Dashboard",
+  "Statistics": "Statistics",
+  "TeacherDashboard": "Teacher Dashboard",
+  "ClassesSchedule": "Classes & Schedule"
+}
